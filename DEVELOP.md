@@ -117,6 +117,6 @@ PayPal identity login has separate credentials and callbacks from merchant conse
 
 The installed PayPal Server SDK is `@paypal/paypal-server-sdk` 2.5.0. APIMatic PayPal Context Plugin skills were used while writing its client and controller configuration, request models, error handling and mocked transport tests. These are coding references, not a runtime integration or evidence of a real payment, see [the integration record](docs/integrations.md#apimatic-context-plugin) and the [Sandbox proof runbook](docs/paypal-sandbox-proof.md).
 
-AG Studio and Bryntum are installed partner packages; their usage and verification limits are recorded in [integrations.md](docs/integrations.md). AG Studio has its own commercial license. PayPal Agent Toolkit is not installed as a runtime dependency. Shared agent guidance lives in [AGENTS.md](AGENTS.md) and reusable project skills in [`.agents/skills`](.agents/skills/unslop/SKILL.md).
+AG Studio and Bryntum are installed partner packages; their usage and verification limits are recorded in [integrations.md](docs/integrations.md). AG Studio has its own commercial license. PayPal Agent Toolkit is not installed as a runtime dependency.
 
 For hosted operation see [deployment](docs/deployment.md), the [full run](docs/full-run.md) and the [Postman smoke collection](docs/postman/README.md).
